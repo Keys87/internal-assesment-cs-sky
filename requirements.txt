@@ -1,0 +1,15 @@
+# Direct dependencies only — see `pip freeze` in env/ for the full resolved set.
+faster-whisper==1.2.1
+groq==1.6.0
+langgraph==1.2.10
+langchain-core==1.5.2
+pydantic==2.13.4
+ultralytics==8.4.110
+mediapipe==1.0.0
+opencv-python==5.0.0.93
+ffmpeg-python==0.2.0
+yt-dlp==2026.7.4
+python-dotenv==1.2.2
+torch==2.13.0
+torchvision==0.28.0
+numpy==2.5.1

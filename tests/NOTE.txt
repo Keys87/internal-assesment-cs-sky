@@ -1,0 +1,11 @@
+pytest is not installed yet (deferred, per project decision).
+
+Two tests are still needed once it is:
+1. Score reliability: same transcript scored multiple times at temperature=0,
+   checking variance (see CLAUDE.md "Validation approach").
+2. Rank-ordering validity: hand-built strong vs. weak transcript pairs,
+   checking the LLM scores the stronger one higher.
+
+Plus a pure-function test for pipeline/stages/s5_clip_type.py's TRACK vs.
+LETTERBOX decision rule, using fabricated detection sequences (no real
+video needed).
