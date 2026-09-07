@@ -52,7 +52,23 @@ def main():
     if args.stop_after == "transcribe":
         return
 
-    segments = s2_segment.run(words)
+    video_length_choice = input("Video length:\n1) 15s\n2) 30s\n3) 60s\nChoice e.g 1: ")
+    match video_length_choice.strip():
+        case "1":
+            video_runtime = 15
+        case "2":
+            video_runtime = 30
+        case "3":
+            video_runtime = 60
+        case _:
+            raise ValueError(f"Unsupported video length choice: {video_length_choice!r}")
+
+    segments = s2_segment.run(
+        words,
+        video_runtime=video_runtime,
+        video_path=ingested["video_path"],
+        metadata=ingested["metadata"]
+    )
     print(f"[segment] {len(segments)} candidate segments")
     if args.stop_after == "segment":
         return

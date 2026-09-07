@@ -43,6 +43,9 @@ FRAME_SAMPLE_INTERVAL = 5  # sample every Nth frame; revisit after CPU throughpu
 OUTPUT_WIDTH = 1080
 OUTPUT_HEIGHT = 1920
 
+# --- Punishment Constant ---
+K = 1
+
 # --- Component 5 (TRACK vs. LETTERBOX decision rule) ---
 # TODO(student): set these. No default committed — see pipeline/stages/s5_clip_type.py.
 CLIP_TYPE_CONFIDENCE_THRESHOLD = None
