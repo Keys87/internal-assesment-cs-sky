@@ -1,0 +1,14 @@
+[project]
+name = "longform-to-shortform-pipeline"
+version = "0.1.0"
+description = "Long-form to short-form video pipeline (IB CS IA)"
+requires-python = ">=3.13"
+
+[tool.setuptools.packages.find]
+include = ["pipeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: hits the real LLM endpoint or a real video; deselected by default"]
+addopts = "-m 'not integration'"
